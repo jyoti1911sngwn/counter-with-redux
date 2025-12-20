@@ -12,12 +12,12 @@ function App() {
   }
   return (
     <div className="App">
-     <button onClick={increment}>
-      +
-     </button>
-     {count}
      <button onClick={decrement}>
       -
+     </button>
+     {count}
+     <button onClick={increment}>
+      +
      </button>
     </div>
   );
